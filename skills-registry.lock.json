@@ -149,7 +149,7 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
       "ref": "main",
-      "folderSha": "6eb1e83fc674d5e52e56b61cf2873aa32eb44317"
+      "folderSha": "4b5c0f2626911f5f97bacfaec57832337941ad54"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -216,7 +216,7 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/domain-modeling",
       "ref": "main",
-      "folderSha": "db8ef024fb9a7b2022d57289359ae96cff0d8483"
+      "folderSha": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158"
     },
     "drizzle-orm": {
       "repo": "fellipeutaka/leon",
@@ -490,7 +490,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/qa-gate",
       "ref": "main",
-      "folderSha": "a2517e02ef86ccd078c60be8186e2e5f0074db76"
+      "folderSha": "48495be54b231847c66e6fc40ce02a67990fbd91"
     },
     "react": {
       "repo": "pedronauck/skills",
@@ -520,14 +520,14 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "ea1999aab84265842e8fcf71c92a6f117a7bae1a"
+      "folderSha": "aad1461ab20c4115bf2d2c07388d2168a0cbbb96"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
       "path": "plugins/astral/skills/ruff",
       "ref": "main",
       "folderSha": "c561da3704d8c273e79c564ca6794d048a1002c4",
-      "licenseSha": "014835144877ea9c926d027ece3e1a26290cf481"
+      "licenseSha": "7d8f45f7d4f2197af775bb33ffd89d2766b6f81d"
     },
     "rust-cli": {
       "repo": "tumf/skills",
@@ -557,13 +557,13 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/setup-context-driven",
       "ref": "main",
-      "folderSha": "327012f6aa8c617e071172b39b36c32b07b2048a"
+      "folderSha": "51801d9d1e8b9a8ab6dd1949cbae725aecf2c4a7"
     },
     "shadcn": {
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn",
       "ref": "main",
-      "folderSha": "900e3dff4bc1b341db90a147bee6dbed4c2add3c"
+      "folderSha": "b46b6122225d82623f4f5d7865d955a07a6d514c"
     },
     "skill-creator": {
       "repo": "anthropics/claude-plugins-official",
@@ -654,7 +654,7 @@
       "path": "plugins/astral/skills/ty",
       "ref": "main",
       "folderSha": "43487ab4bd3119546be0bb582b7195275815c964",
-      "licenseSha": "014835144877ea9c926d027ece3e1a26290cf481"
+      "licenseSha": "7d8f45f7d4f2197af775bb33ffd89d2766b6f81d"
     },
     "typer": {
       "repo": "fastapi/typer",
@@ -687,7 +687,7 @@
       "path": "plugins/astral/skills/uv",
       "ref": "main",
       "folderSha": "46f8fea3384b4d49360a1ad91bf2325ee3736ede",
-      "licenseSha": "014835144877ea9c926d027ece3e1a26290cf481"
+      "licenseSha": "7d8f45f7d4f2197af775bb33ffd89d2766b6f81d"
     },
     "vertical-slice-architecture": {
       "repo": "mryll/skills",
@@ -735,7 +735,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-tasks",
       "ref": "main",
-      "folderSha": "69f3aa7ebdeb61ea1c4a26613c768c044994a244"
+      "folderSha": "54c5ac356e0d6baf370158e724ef9d1e6b974d21"
     },
     "write-techspec": {
       "repo": "marcioaltoe/roundfix",
