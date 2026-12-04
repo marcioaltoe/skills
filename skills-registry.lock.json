@@ -216,7 +216,7 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/domain-modeling",
       "ref": "main",
-      "folderSha": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158"
+      "folderSha": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda"
     },
     "drizzle-orm": {
       "repo": "fellipeutaka/leon",
@@ -256,13 +256,13 @@
       "folderSha": "9487d2cf8e2a813b9a54136a8516a5f54268e8e3"
     },
     "fixing-accessibility": {
-      "repo": "ibelick/ui-skills",
+      "repo": "ibelick/skills",
       "path": "skills/fixing-accessibility",
       "ref": "main",
       "folderSha": "e825388bce62e4456ed3b2b899c9bc58f5873c5b"
     },
     "fixing-motion-performance": {
-      "repo": "ibelick/ui-skills",
+      "repo": "ibelick/skills",
       "path": "skills/fixing-motion-performance",
       "ref": "main",
       "folderSha": "76e5757bd2eb8ff38ff667eca9b665cbd707a386"
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "62114fdb96fe3d9448ee44c8e5acdbcb4de2d71d",
+      "folderSha": "daac408304128d0e2077e833d0df6c6704dc8470",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
