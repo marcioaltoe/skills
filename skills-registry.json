@@ -526,7 +526,7 @@
       "author": "Ibelick",
       "tags": ["frontend", "accessibility", "react", "testing", "code-review"],
       "local-path": "skills/06-review-repair/fixing-accessibility",
-      "repo": "ibelick/ui-skills",
+      "repo": "ibelick/skills",
       "path": "skills/fixing-accessibility",
       "ref": "main",
       "update": "auto",
@@ -536,7 +536,7 @@
       "author": "Ibelick",
       "tags": ["frontend", "motion", "performance", "accessibility", "code-review"],
       "local-path": "skills/06-review-repair/fixing-motion-performance",
-      "repo": "ibelick/ui-skills",
+      "repo": "ibelick/skills",
       "path": "skills/fixing-motion-performance",
       "ref": "main",
       "update": "auto",
@@ -1219,17 +1219,12 @@
       "update": "auto",
       "collection": "03-engineering-design",
       "license-path": "LICENSE",
-      "curation-note": "local-patches make SKILL.md call <skill-dir>/scripts/search.py instead of the plugin-only ${CLAUDE_PLUGIN_ROOT} path, so the scripts run from .agents/skills installs. The scripts require Python 3 (standard library only; the macOS system python3 works).",
+      "curation-note": "Upstream resolves scripts/search.py from the skill directory since #610, so no path patch is needed. The local patch keeps the Python guidance: try python3 first, never install Python on the user's behalf, and fall back to the rules without the searches. The scripts require Python 3 (standard library only; the macOS system python3 works).",
       "local-patches": [
         {
           "file": "SKILL.md",
-          "find": "python \"${CLAUDE_PLUGIN_ROOT}/.claude/skills/ui-ux-pro-max/scripts/search.py\"",
-          "replace": "python3 \"<skill-dir>/scripts/search.py\""
-        },
-        {
-          "file": "SKILL.md",
           "find": "If `python` is not found, try `python3`, then `py -3`. Requires Python 3.x, no external dependencies (see README for install instructions if Python is missing).",
-          "replace": "`<skill-dir>` is the absolute path of the directory that contains this `SKILL.md`: for example `<project-root>/.agents/skills/ui-ux-pro-max` for a project install or `~/.agents/skills/ui-ux-pro-max` for a global one. Claude Code shows it as \"Base directory for this skill\" when the skill loads. Replace the placeholder with that path in every command below.\n\nThe scripts require Python 3 (standard library only, no network access). If `python3` is not found, try `python`, then `py -3`. If Python 3 is not installed, do not install it yourself: ask the user to install it, and meanwhile use the rules in this file and `references/quick-reference.md` without the searches."
+          "replace": "The scripts require Python 3 (standard library only, no network access). If `python` is not found, try `python3`, then `py -3`. If Python 3 is not installed, do not install it yourself: ask the user to install it, and meanwhile use the rules in this file and `references/quick-reference.md` without the searches."
         }
       ]
     },
