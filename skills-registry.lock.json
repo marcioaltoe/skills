@@ -59,7 +59,7 @@
       "repo": "vercel/ai",
       "path": "skills/ai-sdk",
       "ref": "main",
-      "folderSha": "f0a63823ca82c30c6af320e94cbed1d769503196"
+      "folderSha": "8ae2ea95c5d983d0843bf973a9db352398b7802a"
     },
     "app-renderer-systems": {
       "repo": "pedronauck/skills",
@@ -356,7 +356,7 @@
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
       "ref": "main",
-      "folderSha": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9"
+      "folderSha": "cc8ff87b358cf0330007c7538574bc274154869a"
     },
     "hono": {
       "repo": "fellipeutaka/leon",
