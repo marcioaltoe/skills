@@ -374,7 +374,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/implement-task",
       "ref": "main",
-      "folderSha": "ed0af3ffa7cc6fe921af12ef1e37ace63b09b4f3"
+      "folderSha": "103d9199b0ff04e69278bed09fe1959d787aa2b0"
     },
     "inngest-cli": {
       "repo": "inngest/inngest-skills",
@@ -490,7 +490,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/qa-gate",
       "ref": "main",
-      "folderSha": "48495be54b231847c66e6fc40ce02a67990fbd91"
+      "folderSha": "6495052e84074808e747da4fe425ce05f0879397"
     },
     "react": {
       "repo": "pedronauck/skills",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "daac408304128d0e2077e833d0df6c6704dc8470",
+      "folderSha": "cc8f56632df235b8e48109efa83fdc0ac6e3be6d",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
