@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "aad1461ab20c4115bf2d2c07388d2168a0cbbb96"
+      "folderSha": "3ceef5f78d98ddb923370a5d4e960705242fb1f5"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -735,7 +735,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-tasks",
       "ref": "main",
-      "folderSha": "54c5ac356e0d6baf370158e724ef9d1e6b974d21"
+      "folderSha": "7f23cc5ba6b60b0aba64f41efa57540ce35bbeea"
     },
     "write-techspec": {
       "repo": "marcioaltoe/roundfix",
