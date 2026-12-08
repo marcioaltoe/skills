@@ -563,7 +563,7 @@
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn",
       "ref": "main",
-      "folderSha": "b46b6122225d82623f4f5d7865d955a07a6d514c"
+      "folderSha": "b43c780b77afe0c72eb7579295d52f388be29b88"
     },
     "skill-creator": {
       "repo": "anthropics/claude-plugins-official",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "cc8f56632df235b8e48109efa83fdc0ac6e3be6d",
+      "folderSha": "1dbb3161e1a2f3b3ae3ce02940478da55be416dd",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
