@@ -149,7 +149,7 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
       "ref": "main",
-      "folderSha": "4b5c0f2626911f5f97bacfaec57832337941ad54"
+      "folderSha": "d2eb3d50d7472b8c295a125602d1e41d51dd831f"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -173,7 +173,7 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/copywriting",
       "ref": "main",
-      "folderSha": "1987bb2691c0de702a0563bc805be6185c9bf683"
+      "folderSha": "c786cae5ccd6a1c7b7d06ae9ee5a93e8f11ff2f6"
     },
     "core-web-vitals": {
       "repo": "addyosmani/web-quality-skills",
@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "8e800691db6f946f4431900728affe18fe26acb2",
+      "folderSha": "799bf45c1562f27d13576f6d3ac93d2bac7cf688",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -356,7 +356,7 @@
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
       "ref": "main",
-      "folderSha": "cc8ff87b358cf0330007c7538574bc274154869a"
+      "folderSha": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb"
     },
     "hono": {
       "repo": "fellipeutaka/leon",
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "3ceef5f78d98ddb923370a5d4e960705242fb1f5"
+      "folderSha": "19b973aab9c267a36e93826d9202bc5b9ce334e2"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "1dbb3161e1a2f3b3ae3ce02940478da55be416dd",
+      "folderSha": "8e18071ef8cb178db3dc00c5fbca66ea92b2610d",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
@@ -723,25 +723,25 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-idea",
       "ref": "main",
-      "folderSha": "4502c7245c4889b65f72f6c355d2567f57024c85"
+      "folderSha": "569740e827293d19eef734c534aa90432541565b"
     },
     "write-prd": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-prd",
       "ref": "main",
-      "folderSha": "806d8c31c303a7a55af8284b6a3f59c0a52d0da0"
+      "folderSha": "9a8300c93a5fe7e45bc803058824d38fe37bfd99"
     },
     "write-tasks": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-tasks",
       "ref": "main",
-      "folderSha": "7f23cc5ba6b60b0aba64f41efa57540ce35bbeea"
+      "folderSha": "900886dce9858a2fed7588b6393858aef7fdf055"
     },
     "write-techspec": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-techspec",
       "ref": "main",
-      "folderSha": "5532e14a2fdf5157658a5f970fdda73862dc7c6b"
+      "folderSha": "d65ac7aff6a1a39469e06c3fe089baa01deea039"
     },
     "writing-clearly-and-concisely": {
       "repo": "softaworks/agent-toolkit",
