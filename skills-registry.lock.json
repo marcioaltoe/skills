@@ -374,7 +374,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/implement-task",
       "ref": "main",
-      "folderSha": "103d9199b0ff04e69278bed09fe1959d787aa2b0"
+      "folderSha": "e45285dd5af2366e6e714df2fb7c639d32f30cf9"
     },
     "inngest-cli": {
       "repo": "inngest/inngest-skills",
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "19b973aab9c267a36e93826d9202bc5b9ce334e2"
+      "folderSha": "6945bf088724283e6380999be454a4fb0a5c10a8"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "8e18071ef8cb178db3dc00c5fbca66ea92b2610d",
+      "folderSha": "c3130a75d2460644b45607112e365e8212553bbc",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
@@ -735,7 +735,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-tasks",
       "ref": "main",
-      "folderSha": "900886dce9858a2fed7588b6393858aef7fdf055"
+      "folderSha": "4b1a11f71f684c4de262232ca878db3176f05aef"
     },
     "write-techspec": {
       "repo": "marcioaltoe/roundfix",
