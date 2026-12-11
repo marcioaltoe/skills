@@ -51,6 +51,7 @@ jobs:
             exit 1
           fi
           node scripts/check-setups.mjs
+          node scripts/check-baseline-coverage.mjs
           node scripts/check-registry.mjs
           # Scoped to the lockfile: it is the only repo-owned file this job
           # rewrites, and ci-validate never runs on the resulting push.
@@ -189,6 +190,7 @@ jobs:
             exit 1
           fi
           node scripts/check-setups.mjs
+          node scripts/check-baseline-coverage.mjs
           node scripts/check-registry.mjs
           # Scoped to the lockfile: it is the only repo-owned file this job
           # rewrites, and ci-validate never runs on the resulting push.

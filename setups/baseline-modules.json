@@ -1,0 +1,17 @@
+{
+  "content": [],
+  "devops": ["core", "context-workflow", "autonomous-work"],
+  "go": ["core", "context-workflow", "go", "cli-surface", "tui-surface", "autonomous-work"],
+  "python": ["core", "context-workflow", "python", "autonomous-work"],
+  "rust": ["core", "context-workflow", "rust", "cli-surface", "autonomous-work"],
+  "typescript": [
+    "core",
+    "context-workflow",
+    "typescript",
+    "bun",
+    "monorepo",
+    "backend",
+    "frontend",
+    "autonomous-work"
+  ]
+}
