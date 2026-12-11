@@ -326,3 +326,12 @@ installs the `typesafe-ai` skill.
 - Log the versioned `model` ID that each response reports. Once thresholds are tuned against a version, pin that ID instead of the alias, because the alias moves with new releases.
 - Keep questions and thresholds in one reviewable location and validate judgments against representative cases. Jev is strongest in English, so validate Portuguese or other non-English content before relying on its confidence.
 - Read `TYPESAFE_API_KEY` from the environment only. Never print or commit it, and do not make live API calls unless the task authorizes sending the data and incurring API usage.
+
+## Session model and Spec authoring
+
+Marcio's decision of 2026-12-11 08:35 BRT (ai-memory message `01a264d4`):
+project sessions run on Sonnet (`"model": "sonnet"` in `.claude/settings.json`),
+while the Praetor, the Jarvis and the Censor stay on the global model.
+
+- Idea, PRD, TechSpec and Tasks are not written by the Sonnet session: the session asks Marcio the questions and gathers the decisions; writing the files goes to the phase's Author Subagent (`.claude/agents/roundfix-<phase>-author.md`), on the model declared in `skills.authoring`; where the repository does not have it yet, to the Agent tool with model `opus`. The subagent loads the `write-*` skill with the full context.
+- Plan review belongs to the Praetor.
