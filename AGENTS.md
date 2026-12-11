@@ -311,6 +311,14 @@ two channels.
   with Monitor, `/loop`, ScheduleWakeup, CronCreate or repeated model
   queries. Use a script with no model that exits, and so wakes the session,
   only on an exception.
+- **mandatory**: Start a message subject with `URGENTE:` only when waiting
+  5 minutes or more causes harm: a client service down; a client delivery or
+  legal deadline due the same day blocked; data at risk or an exposed
+  credential; an expensive Run spending without progress. Everything else
+  goes unmarked and grouped: results, blockers with no same-day deadline,
+  plans, `PEDIDO DE DECISÃO`. The format blocks (`PEDIDO DE DECISÃO`,
+  `SPEC PARA O QUADRO`, `PEDIDO DE ENVIO`) do not change (Marcio's decision
+  of 2026-12-11, ai-memory message `01a264d8`).
 - **mandatory**: The project `.claude/settings.json` sets
   `CLAUDE_CODE_AUTO_COMPACT_WINDOW=300000` and
   `CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS=100000`. Effort stays medium.
