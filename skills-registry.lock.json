@@ -59,7 +59,7 @@
       "repo": "vercel/ai",
       "path": "skills/ai-sdk",
       "ref": "main",
-      "folderSha": "8ae2ea95c5d983d0843bf973a9db352398b7802a"
+      "folderSha": "e3b2e35f4c9415b91c4c9066f227df92581e0eb8"
     },
     "app-renderer-systems": {
       "repo": "pedronauck/skills",
@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "799bf45c1562f27d13576f6d3ac93d2bac7cf688",
+      "folderSha": "60c0507b2d2463aa3941319a78bbd1e0ae6af38d",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "6945bf088724283e6380999be454a4fb0a5c10a8"
+      "folderSha": "235664b3cfad3ba48abf6c8336f4aa675a828c9d"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
