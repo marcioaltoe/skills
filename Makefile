@@ -32,6 +32,7 @@ setup-list: ## List available setup presets
 
 setups-check: ## Validate setup preset files
 	@node scripts/check-setups.mjs
+	@node scripts/check-baseline-coverage.mjs
 
 registry-check: ## Validate registry, lockfile, and frontmatter consistency
 	@node scripts/check-registry.mjs

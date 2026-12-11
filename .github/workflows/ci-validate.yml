@@ -36,6 +36,9 @@ jobs:
       - name: Check setup presets
         run: node scripts/check-setups.mjs
 
+      - name: Check setup coverage of the Roundfix Baseline
+        run: node scripts/check-baseline-coverage.mjs
+
       - name: Check registry consistency
         run: node scripts/check-registry.mjs
 
