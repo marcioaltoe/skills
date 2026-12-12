@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "60c0507b2d2463aa3941319a78bbd1e0ae6af38d",
+      "folderSha": "62fecffbcc1e544804424fb7b00333c1bbe34e34",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -587,7 +587,7 @@
       "repo": "obra/superpowers",
       "path": "skills/systematic-debugging",
       "ref": "main",
-      "folderSha": "774f23e27e35cb0a89ede39156e7b079fbb84190"
+      "folderSha": "3b1676fa82dd5df1bf484191646c6a80274ff1be"
     },
     "tactical-ddd": {
       "repo": "tech-leads-club/agent-skills",
