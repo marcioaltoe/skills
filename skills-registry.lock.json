@@ -71,7 +71,7 @@
       "repo": "pedronauck/skills",
       "path": "skills/mine/architectural-analysis",
       "ref": "main",
-      "folderSha": "63a2ad820e3cdaa72f42b1b882c7f4cf0f4e4be3"
+      "folderSha": "bb1979efac37c13d22d5c7f15cee8802810f3f6f"
     },
     "archive-spec": {
       "repo": "marcioaltoe/roundfix",
@@ -107,7 +107,7 @@
       "repo": "pedronauck/skills",
       "path": "skills/mine/bubbletea",
       "ref": "main",
-      "folderSha": "cc75c189e85f17ea582ed827573b6e9e1a12f008"
+      "folderSha": "6dfb0554899a688f95a0f649ba353941c6f3874f"
     },
     "building-components": {
       "repo": "vercel/components.build",
@@ -149,7 +149,7 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
       "ref": "main",
-      "folderSha": "d2eb3d50d7472b8c295a125602d1e41d51dd831f"
+      "folderSha": "4002c4cd9ca58d3840a6ec830d68756218ea801c"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "62fecffbcc1e544804424fb7b00333c1bbe34e34",
+      "folderSha": "cbdd3f539028056c12ae319713fc375f05192bb6",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -277,7 +277,7 @@
       "repo": "pedronauck/skills",
       "path": "skills/mine/git-rebase",
       "ref": "main",
-      "folderSha": "30c81346b73f26e3a5cf46007a3c19a375fcbd78"
+      "folderSha": "f09987444185d21d52508a1ec25ee5d4ea65d27b"
     },
     "github-pr-workflow": {
       "repo": "paperclipai/paperclip",
@@ -374,7 +374,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/implement-task",
       "ref": "main",
-      "folderSha": "e45285dd5af2366e6e714df2fb7c639d32f30cf9"
+      "folderSha": "6ff5334f266c9d0d32d60365eea68bcecd500f26"
     },
     "inngest-cli": {
       "repo": "inngest/inngest-skills",
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "04deca3996d28aea16adbdac7a8f3bbb217e2cf6"
+      "folderSha": "5e0e58484949d96db904fbea534c3e040cca4b42"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -635,7 +635,7 @@
       "repo": "pedronauck/skills",
       "path": "skills/mine/testing-boss",
       "ref": "main",
-      "folderSha": "9f89c6b8caab5c07bbdd89e144ed4d25e0796190"
+      "folderSha": "21cf306002a65174b6ca4265f4d0827e46e6d9d9"
     },
     "tui-design": {
       "repo": "hyperb1iss/hyperskills",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "36e2cf85304c8d92b908fb4b515fcead04f6924e",
+      "folderSha": "9782a3501acfc6ddc2e2cc866df96d69620b202d",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
@@ -723,25 +723,25 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-idea",
       "ref": "main",
-      "folderSha": "569740e827293d19eef734c534aa90432541565b"
+      "folderSha": "7771f53e2ba78cd50d1dce672c98efa0dc5c3bbf"
     },
     "write-prd": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-prd",
       "ref": "main",
-      "folderSha": "9a8300c93a5fe7e45bc803058824d38fe37bfd99"
+      "folderSha": "93a549e0e4bc3bc469329c41dd59cbcc4af6e9f4"
     },
     "write-tasks": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-tasks",
       "ref": "main",
-      "folderSha": "4b1a11f71f684c4de262232ca878db3176f05aef"
+      "folderSha": "19357c3cb7909913eccb0c208ff0f3447e42f0b2"
     },
     "write-techspec": {
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/write-techspec",
       "ref": "main",
-      "folderSha": "d65ac7aff6a1a39469e06c3fe089baa01deea039"
+      "folderSha": "767e9a74481d127d9685b5141f3bc918cac736ed"
     },
     "writing-clearly-and-concisely": {
       "repo": "softaworks/agent-toolkit",
