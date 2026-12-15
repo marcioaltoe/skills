@@ -59,7 +59,7 @@
       "repo": "vercel/ai",
       "path": "skills/ai-sdk",
       "ref": "main",
-      "folderSha": "e3b2e35f4c9415b91c4c9066f227df92581e0eb8"
+      "folderSha": "02ee7716cce30a1144a17057b51e913669805520"
     },
     "app-renderer-systems": {
       "repo": "pedronauck/skills",
@@ -149,7 +149,7 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
       "ref": "main",
-      "folderSha": "4002c4cd9ca58d3840a6ec830d68756218ea801c"
+      "folderSha": "ff845ab228a883fb7dd2453cc5931dda8eedede6"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -191,7 +191,7 @@
       "repo": "streamlit/streamlit",
       "path": "lib/streamlit/.agents/meta-skill/developing-with-streamlit",
       "ref": "develop",
-      "folderSha": "a2c22c19c9fc1a6d5b1f517771fab35600f346cb",
+      "folderSha": "3cfb00112e704a3af4a2d85f8180e875f40f2efb",
       "licenseSha": "57bc88a15a0ee8266c259b2667e64608d3f7e292"
     },
     "doc-coauthoring": {
@@ -241,7 +241,7 @@
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
       "ref": "main",
-      "folderSha": "76a98a285cb0434f3d39e1a873823556330e398b"
+      "folderSha": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68"
     },
     "firecrawl": {
       "repo": "firecrawl/cli",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "9782a3501acfc6ddc2e2cc866df96d69620b202d",
+      "folderSha": "4e79a251636525f9ac4628a39f043bfd2eef8f0c",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
