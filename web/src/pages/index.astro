@@ -1,7 +1,7 @@
 ---
-import data from '../data/skills.json';
-import SkillCard from '../components/SkillCard.astro';
-import '../styles/global.css';
+import data from "../data/skills.json";
+import SkillCard from "../components/SkillCard.astro";
+import "../styles/global.css";
 
 const { skills, collections, tags, tagsAll, total, repo } = data;
 
@@ -24,14 +24,30 @@ const favicon =
   <body>
     <header class="site-header">
       <div class="site-header__inner">
-        <a class="brand" href="#top">🧩 <span>Skills Catalog</span></a>
+        <a class="brand" href="#top">
+          🧩 <span>Skills Catalog</span>
+        </a>
         <div class="site-header__actions">
-          <a class="repo-link" href="./setups/">Setups</a>
-          <a class="repo-link" href={`https://github.com/${repo}`} target="_blank" rel="noopener noreferrer">
+          <a class="repo-link" href="./setups/">
+            Setups
+          </a>
+          <a
+            class="repo-link"
+            href={`https://github.com/${repo}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {repo} ↗
           </a>
-          <a class="gh-btn" href={`https://github.com/${repo}`} target="_blank" rel="noopener noreferrer">
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>
+          <a
+            class="gh-btn"
+            href={`https://github.com/${repo}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+            </svg>
             GitHub
           </a>
         </div>
@@ -47,12 +63,15 @@ const favicon =
             <small>Curated agent skills</small>
           </div>
           <div class="stat">
-            <span class="stat__n">{collections.length}</span> <span class="stat__label">collections</span>
+            <span class="stat__n">{collections.length}</span>{" "}
+            <span class="stat__label">collections</span>
             <small>Across all domains</small>
           </div>
         </div>
         <div class="search">
-          <span class="search__icon" aria-hidden="true">⌕</span>
+          <span class="search__icon" aria-hidden="true">
+            ⌕
+          </span>
           <input
             id="search"
             type="search"
@@ -69,27 +88,37 @@ const favicon =
       <aside class="sidebar">
         <div class="sidebar__head">
           <h2>Filters</h2>
-          <button class="link-btn" id="reset" type="button">Reset</button>
+          <button class="link-btn" id="reset" type="button">
+            Reset
+          </button>
         </div>
 
         <section class="filter-group">
           <h3>Collections</h3>
-          <input class="mini-search" id="collection-search" type="search" placeholder="Search collections…" aria-label="Search collections" />
+          <input
+            class="mini-search"
+            id="collection-search"
+            type="search"
+            placeholder="Search collections…"
+            aria-label="Search collections"
+          />
           <ul class="checklist" id="collection-list">
             <li class="checkrow">
-              <label><input type="checkbox" data-collection="all" checked /> <span class="checkrow__label">All Collections</span> <span class="checkrow__n">{total}</span></label>
+              <label>
+                <input type="checkbox" data-collection="all" checked />{" "}
+                <span class="checkrow__label">All Collections</span>{" "}
+                <span class="checkrow__n">{total}</span>
+              </label>
             </li>
-            {
-              collections.map((c, i) => (
-                <li class="checkrow" data-rank={i}>
-                  <label>
-                    <input type="checkbox" data-collection={c.value} />
-                    <span class="checkrow__label">{c.label}</span>
-                    <span class="checkrow__n">{c.count}</span>
-                  </label>
-                </li>
-              ))
-            }
+            {collections.map((c, i) => (
+              <li class="checkrow" data-rank={i}>
+                <label>
+                  <input type="checkbox" data-collection={c.value} />
+                  <span class="checkrow__label">{c.label}</span>
+                  <span class="checkrow__n">{c.count}</span>
+                </label>
+              </li>
+            ))}
           </ul>
         </section>
 
@@ -98,10 +127,22 @@ const favicon =
           <label class="toggle">
             <input type="checkbox" id="author-tags-toggle" />
             <span>Include author tags</span>
-            <span class="info" title="Also show each skill's own frontmatter tags" aria-hidden="true">ⓘ</span>
+            <span
+              class="info"
+              title="Also show each skill's own frontmatter tags"
+              aria-hidden="true"
+            >
+              ⓘ
+            </span>
             <span class="sr-only">Also show each skill's own frontmatter tags</span>
           </label>
-          <input class="mini-search" id="tag-search" type="search" placeholder="Search tags…" aria-label="Search tags" />
+          <input
+            class="mini-search"
+            id="tag-search"
+            type="search"
+            placeholder="Search tags…"
+            aria-label="Search tags"
+          />
           <ul class="checklist" id="tag-list"></ul>
           <button class="link-btn show-more" id="tags-toggle" type="button"></button>
         </section>
@@ -111,17 +152,19 @@ const favicon =
         <div class="collections-bar">
           <span class="crumb">Collections</span>
           <div class="pills" id="collection-pills">
-            <button class="pill is-active" data-collection="all" type="button">All <span class="pill__n">{total}</span></button>
-            {
-              collections.map((c, i) => (
-                <button class="pill" data-collection={c.value} data-rank={i} type="button">
-                  {c.label} <span class="pill__n">{c.count}</span>
-                </button>
-              ))
-            }
+            <button class="pill is-active" data-collection="all" type="button">
+              All <span class="pill__n">{total}</span>
+            </button>
+            {collections.map((c, i) => (
+              <button class="pill" data-collection={c.value} data-rank={i} type="button">
+                {c.label} <span class="pill__n">{c.count}</span>
+              </button>
+            ))}
             <button class="pill pill--more" id="pills-more" type="button"></button>
           </div>
-          <button class="link-btn clear-all" id="clear-all" type="button">Clear all ✕</button>
+          <button class="link-btn clear-all" id="clear-all" type="button">
+            Clear all ✕
+          </button>
         </div>
 
         <div class="controls-bar">
@@ -145,8 +188,24 @@ const favicon =
               </select>
             </label>
             <div class="view-toggle" role="group" aria-label="View">
-              <button class="view-btn is-active" data-view="grid" type="button" title="Grid view" aria-label="Grid view">▦</button>
-              <button class="view-btn" data-view="list" type="button" title="List view" aria-label="List view">☰</button>
+              <button
+                class="view-btn is-active"
+                data-view="grid"
+                type="button"
+                title="Grid view"
+                aria-label="Grid view"
+              >
+                ▦
+              </button>
+              <button
+                class="view-btn"
+                data-view="list"
+                type="button"
+                title="List view"
+                aria-label="List view"
+              >
+                ☰
+              </button>
             </div>
           </div>
         </div>
@@ -154,9 +213,13 @@ const favicon =
         <p class="result-count" id="result-count"></p>
 
         <div id="card-list" class="view-grid">
-          {skills.map((skill) => <SkillCard skill={skill} />)}
+          {skills.map(skill => (
+            <SkillCard skill={skill} />
+          ))}
         </div>
-        <p class="empty" id="empty" hidden>No skills match your filters.</p>
+        <p class="empty" id="empty" hidden>
+          No skills match your filters.
+        </p>
 
         <nav class="pagination" id="pagination" aria-label="Pagination"></nav>
       </main>
@@ -164,7 +227,17 @@ const favicon =
 
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-    <script define:vars={{ repo, COLLECTIONS: collections, TAGS_OUR: tags, TAGS_ALL: tagsAll, PER_PAGE: 18, PILLS_SHOWN: 5, TAGS_SHOWN: 14 }}>
+    <script
+      define:vars={{
+        repo,
+        COLLECTIONS: collections,
+        TAGS_OUR: tags,
+        TAGS_ALL: tagsAll,
+        PER_PAGE: 18,
+        PILLS_SHOWN: 5,
+        TAGS_SHOWN: 14,
+      }}
+    >
       const $ = (id) => document.getElementById(id);
       const search = $('search');
       const groupSel = $('group');

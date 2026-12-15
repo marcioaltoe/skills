@@ -1,6 +1,6 @@
 ---
-import data from '../data/skills.json';
-import '../styles/global.css';
+import data from "../data/skills.json";
+import "../styles/global.css";
 
 interface Skill {
   name: string;
@@ -24,7 +24,11 @@ interface SetupEntry {
   paths: string[];
 }
 
-const { skills, repo, setups: setupEntries } = data as {
+const {
+  skills,
+  repo,
+  setups: setupEntries,
+} = data as {
   skills: Skill[];
   repo: string;
   setups: SetupEntry[];
@@ -35,15 +39,17 @@ const powershellUrl = `https://raw.githubusercontent.com/${repo}/main/install.ps
 const favicon =
   "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>";
 
-const skillByPath = new Map(skills.map((skill) => [skill.path, skill]));
+const skillByPath = new Map(skills.map(skill => [skill.path, skill]));
 const commandFor = (setup: string) => ({
   macos: `curl -fsSL ${shellUrl} | bash -s -- ${setup}`,
   linux: `curl -fsSL ${shellUrl} | bash -s -- ${setup}`,
   windows: `powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm ${powershellUrl}))) ${setup}"`,
 });
 
-const setups = setupEntries.map((entry) => {
-  const items: SetupSkill[] = entry.paths.map((path) => skillByPath.get(path) ?? { path, missing: true });
+const setups = setupEntries.map(entry => {
+  const items: SetupSkill[] = entry.paths.map(
+    path => skillByPath.get(path) ?? { path, missing: true }
+  );
 
   return {
     slug: entry.slug,
@@ -75,13 +81,27 @@ const listCommands = {
   <body class="setups-page">
     <header class="site-header">
       <div class="site-header__inner">
-        <a class="brand" href="../">🧩 <span>Skills Catalog</span></a>
+        <a class="brand" href="../">
+          🧩 <span>Skills Catalog</span>
+        </a>
         <div class="site-header__actions">
-          <a class="repo-link" href="../">Search skills</a>
-          <a class="repo-link" href={`https://github.com/${repo}/tree/main/setups`} target="_blank" rel="noopener noreferrer">
+          <a class="repo-link" href="../">
+            Search skills
+          </a>
+          <a
+            class="repo-link"
+            href={`https://github.com/${repo}/tree/main/setups`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Setup files ↗
           </a>
-          <a class="gh-btn" href={`https://github.com/${repo}`} target="_blank" rel="noopener noreferrer">
+          <a
+            class="gh-btn"
+            href={`https://github.com/${repo}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             GitHub
           </a>
         </div>
@@ -94,7 +114,8 @@ const listCommands = {
           <p class="eyebrow">Install presets</p>
           <h1>Project setup commands</h1>
           <p>
-            Install only the skills a project needs. These presets call the <code>skills</code> CLI, write
+            Install only the skills a project needs. These presets call the <code>skills</code> CLI,
+            write
             <code>skills-lock.json</code>, and install into <code>.agents/skills</code> by default.
           </p>
         </div>
@@ -115,74 +136,85 @@ const listCommands = {
       <aside class="setup-toc" aria-label="Setup navigation">
         <h2>Setups</h2>
         <nav class="setup-toc__list">
-          {setups.map((setup) => <a href={`#${setup.slug}`}>{setup.slug}</a>)}
+          {setups.map(setup => (
+            <a href={`#${setup.slug}`}>{setup.slug}</a>
+          ))}
         </nav>
 
         <section class="setup-list-command">
           <h3>List setups</h3>
           <div class="code-line">
             <code>{listCommands.macos}</code>
-            <button class="btn btn--copy" type="button" data-copy={listCommands.macos}>Copy</button>
+            <button class="btn btn--copy" type="button" data-copy={listCommands.macos}>
+              Copy
+            </button>
           </div>
         </section>
       </aside>
 
       <div class="setup-content">
-        {
-          setups.map((setup) => (
-            <section class="setup-section" id={setup.slug}>
-              <header class="setup-section__head">
-                <div>
-                  <p class="eyebrow">Setup</p>
-                  <h2>{setup.slug}</h2>
-                  <p>{setup.description}</p>
-                </div>
-                <span class="group__n">{setup.items.length} skills</span>
-              </header>
-
-              <div class="command-list" aria-label={`${setup.slug} install commands`}>
-                <div class="command-row">
-                  <span class="command-row__os">macOS</span>
-                  <code>{setup.commands.macos}</code>
-                  <button class="btn btn--copy" type="button" data-copy={setup.commands.macos}>Copy</button>
-                </div>
-                <div class="command-row">
-                  <span class="command-row__os">Linux</span>
-                  <code>{setup.commands.linux}</code>
-                  <button class="btn btn--copy" type="button" data-copy={setup.commands.linux}>Copy</button>
-                </div>
-                <div class="command-row">
-                  <span class="command-row__os">Windows</span>
-                  <code>{setup.commands.windows}</code>
-                  <button class="btn btn--copy" type="button" data-copy={setup.commands.windows}>Copy</button>
-                </div>
+        {setups.map(setup => (
+          <section class="setup-section" id={setup.slug}>
+            <header class="setup-section__head">
+              <div>
+                <p class="eyebrow">Setup</p>
+                <h2>{setup.slug}</h2>
+                <p>{setup.description}</p>
               </div>
+              <span class="group__n">{setup.items.length} skills</span>
+            </header>
 
-              <div class="setup-skills">
-                <h3>Included skills</h3>
-                <div class="setup-skill-list">
-                  {
-                    setup.items.map((skill) =>
-                      skill.missing ? (
-                        <div class="setup-skill setup-skill--missing">
-                          <code>{skill.path}</code>
-                          <span>Missing from catalog</span>
-                          <p>This path is listed in the setup file but was not indexed.</p>
-                        </div>
-                      ) : (
-                        <a class="setup-skill" href={skill.githubUrl} target="_blank" rel="noopener noreferrer">
-                          <code>{skill.name}</code>
-                          <span>{skill.collectionLabel}</span>
-                          <p>{skill.description}</p>
-                        </a>
-                      )
-                    )
-                  }
-                </div>
+            <div class="command-list" aria-label={`${setup.slug} install commands`}>
+              <div class="command-row">
+                <span class="command-row__os">macOS</span>
+                <code>{setup.commands.macos}</code>
+                <button class="btn btn--copy" type="button" data-copy={setup.commands.macos}>
+                  Copy
+                </button>
               </div>
-            </section>
-          ))
-        }
+              <div class="command-row">
+                <span class="command-row__os">Linux</span>
+                <code>{setup.commands.linux}</code>
+                <button class="btn btn--copy" type="button" data-copy={setup.commands.linux}>
+                  Copy
+                </button>
+              </div>
+              <div class="command-row">
+                <span class="command-row__os">Windows</span>
+                <code>{setup.commands.windows}</code>
+                <button class="btn btn--copy" type="button" data-copy={setup.commands.windows}>
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="setup-skills">
+              <h3>Included skills</h3>
+              <div class="setup-skill-list">
+                {setup.items.map(skill =>
+                  skill.missing ? (
+                    <div class="setup-skill setup-skill--missing">
+                      <code>{skill.path}</code>
+                      <span>Missing from catalog</span>
+                      <p>This path is listed in the setup file but was not indexed.</p>
+                    </div>
+                  ) : (
+                    <a
+                      class="setup-skill"
+                      href={skill.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <code>{skill.name}</code>
+                      <span>{skill.collectionLabel}</span>
+                      <p>{skill.description}</p>
+                    </a>
+                  )
+                )}
+              </div>
+            </div>
+          </section>
+        ))}
       </div>
     </main>
 
