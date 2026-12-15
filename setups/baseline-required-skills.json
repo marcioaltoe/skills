@@ -1,6 +1,5 @@
 {
   "schema": "roundfix/baseline-required-skills/v1",
-  "source": "provisional: marcioaltoe/roundfix@62601c70 module assets, minus the 22 skills leaving the Baseline",
   "modules": [
     {
       "module": "autonomous-work",
@@ -78,6 +77,10 @@
       ]
     },
     {
+      "module": "external-triage",
+      "skills": []
+    },
+    {
       "module": "frontend",
       "skills": [
         "agent-browser",
@@ -118,11 +121,23 @@
     },
     {
       "module": "python",
-      "skills": ["uv", "ruff", "ty", "pytest", "python-services", "typer", "python-file-pipelines"]
+      "skills": ["pytest", "python-file-pipelines", "python-services", "ruff", "ty", "typer", "uv"]
+    },
+    {
+      "module": "repository-extension",
+      "skills": []
     },
     {
       "module": "rust",
       "skills": ["rust-expert"]
+    },
+    {
+      "module": "secondbrain",
+      "skills": []
+    },
+    {
+      "module": "spec-workflow",
+      "skills": []
     },
     {
       "module": "tui-surface",
@@ -131,10 +146,10 @@
     {
       "module": "typescript",
       "skills": [
+        "app-renderer-systems",
         "clean-code",
         "codebase-design",
         "docker",
-        "app-renderer-systems",
         "find-rules",
         "find-skills",
         "humanizer",
