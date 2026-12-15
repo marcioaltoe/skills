@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "60c0507b2d2463aa3941319a78bbd1e0ae6af38d",
+      "folderSha": "62fecffbcc1e544804424fb7b00333c1bbe34e34",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -368,7 +368,7 @@
       "repo": "blader/humanizer",
       "path": "",
       "ref": "main",
-      "folderSha": "a32f24407364c74c812b43c15926d638bee1e072"
+      "folderSha": "a7d8ee075f06e624024beac0d4485b179a5e16ab"
     },
     "implement-task": {
       "repo": "marcioaltoe/roundfix",
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "235664b3cfad3ba48abf6c8336f4aa675a828c9d"
+      "folderSha": "04deca3996d28aea16adbdac7a8f3bbb217e2cf6"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -587,7 +587,7 @@
       "repo": "obra/superpowers",
       "path": "skills/systematic-debugging",
       "ref": "main",
-      "folderSha": "774f23e27e35cb0a89ede39156e7b079fbb84190"
+      "folderSha": "3b1676fa82dd5df1bf484191646c6a80274ff1be"
     },
     "tactical-ddd": {
       "repo": "tech-leads-club/agent-skills",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "c3130a75d2460644b45607112e365e8212553bbc",
+      "folderSha": "36e2cf85304c8d92b908fb4b515fcead04f6924e",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
