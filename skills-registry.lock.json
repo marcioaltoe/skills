@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "5e0e58484949d96db904fbea534c3e040cca4b42"
+      "folderSha": "8204a8e93434728124beefcece47966793d08ffa"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "4e79a251636525f9ac4628a39f043bfd2eef8f0c",
+      "folderSha": "e2b22b022b688b287c8be1e990ce1d9476275ab2",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
