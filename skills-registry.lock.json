@@ -191,7 +191,7 @@
       "repo": "streamlit/streamlit",
       "path": "lib/streamlit/.agents/meta-skill/developing-with-streamlit",
       "ref": "develop",
-      "folderSha": "3cfb00112e704a3af4a2d85f8180e875f40f2efb",
+      "folderSha": "cde7a34be5d4426ba627d9b9ad2cfd7245e4ac23",
       "licenseSha": "57bc88a15a0ee8266c259b2667e64608d3f7e292"
     },
     "doc-coauthoring": {
@@ -660,7 +660,7 @@
       "repo": "fastapi/typer",
       "path": "typer/.agents/skills/typer",
       "ref": "master",
-      "folderSha": "4fe4b2972221bd73cc5fd598383a2ec744abd5fb",
+      "folderSha": "8db16610410c4c6708b37763ce3eee97ab60e37e",
       "licenseSha": "a7694736cf37716aafec14b24aa8d6316ebe07a3"
     },
     "typesafe-ai": {
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "e2b22b022b688b287c8be1e990ce1d9476275ab2",
+      "folderSha": "8cc979337141aad0e6965d49ff85132443831695",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
