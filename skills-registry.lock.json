@@ -59,7 +59,7 @@
       "repo": "vercel/ai",
       "path": "skills/ai-sdk",
       "ref": "main",
-      "folderSha": "02ee7716cce30a1144a17057b51e913669805520"
+      "folderSha": "a3eafacebf1f5288d0082a179384d0d2213d0022"
     },
     "app-renderer-systems": {
       "repo": "pedronauck/skills",
@@ -131,7 +131,7 @@
       "repo": "avbel/ai-skills",
       "path": "skills/clap-rust",
       "ref": "main",
-      "folderSha": "c7fa9abf211912eb9c774f5682e4b38d6b4cefc2"
+      "folderSha": "990389bbf9ea531cecc4a4eb6febb425af842989"
     },
     "clean-architecture": {
       "repo": "wondelai/skills",
@@ -149,7 +149,7 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare",
       "ref": "main",
-      "folderSha": "ff845ab228a883fb7dd2453cc5931dda8eedede6"
+      "folderSha": "da230a3aaaa8e60d0c263495fe5a7179bb806377"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "cbdd3f539028056c12ae319713fc375f05192bb6",
+      "folderSha": "b43d72b6d88a4e0fae3437c53aebf6b7adc184fb",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -374,7 +374,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/implement-task",
       "ref": "main",
-      "folderSha": "6ff5334f266c9d0d32d60365eea68bcecd500f26"
+      "folderSha": "6c10610909dc1a80a193e2822a284427e0e13548"
     },
     "inngest-cli": {
       "repo": "inngest/inngest-skills",
@@ -520,7 +520,7 @@
       "repo": "marcioaltoe/roundfix",
       "path": ".agents/skills/roundfix",
       "ref": "main",
-      "folderSha": "8204a8e93434728124beefcece47966793d08ffa"
+      "folderSha": "273c16bd04e99f8748bcb8f11d4683e58d7cf392"
     },
     "ruff": {
       "repo": "astral-sh/claude-code-plugins",
