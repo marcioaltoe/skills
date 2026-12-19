@@ -1514,6 +1514,17 @@
       "update": "auto",
       "collection": "07-evidence-delivery",
       "license-path": "LICENSE"
+    },
+    "schema-markup": {
+      "author": "Akii Technologies",
+      "tags": ["seo", "marketing", "ai", "content"],
+      "local-path": "skills/10-marketing/schema-markup",
+      "collection": "10-marketing",
+      "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "path": "skills/schema-markup",
+      "ref": "v3.0.4",
+      "update": "auto",
+      "license-path": "LICENSE"
     }
   }
 }

@@ -766,6 +766,13 @@
       "path": "skills/zustand",
       "ref": "main",
       "folderSha": "61b84c9e85134df000baf9298f83d89e20954fba"
+    },
+    "schema-markup": {
+      "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "path": "skills/schema-markup",
+      "ref": "v3.0.4",
+      "folderSha": "aec8715c81adbf7c3c7f8de52389fcadce6a6a8e",
+      "licenseSha": "53267deb28a6fff7753ddbef24ef15777e913f94"
     }
   }
 }
