@@ -247,7 +247,7 @@
       "repo": "firecrawl/cli",
       "path": "skills/firecrawl",
       "ref": "main",
-      "folderSha": "ac34de54447f1caca723f0a6376380b7d2db424c"
+      "folderSha": "05831882cb400bb843bee71437a72f995be90157"
     },
     "firecrawl-search": {
       "repo": "firecrawl/cli",
@@ -641,7 +641,7 @@
       "repo": "hyperb1iss/hyperskills",
       "path": "skills/tui-design",
       "ref": "main",
-      "folderSha": "ee74d8596ac3dae4ababa85bb753a608d1b42d64"
+      "folderSha": "9044e9206d32a00f4056b196182b9955321c4e05"
     },
     "turborepo": {
       "repo": "fellipeutaka/leon",
