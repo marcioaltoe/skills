@@ -241,7 +241,7 @@
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
       "ref": "main",
-      "folderSha": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68"
+      "folderSha": "0608b9862f6392aae590a5c5fc936dd76c7206ad"
     },
     "firecrawl": {
       "repo": "firecrawl/cli",
