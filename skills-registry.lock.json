@@ -241,7 +241,7 @@
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
       "ref": "main",
-      "folderSha": "0608b9862f6392aae590a5c5fc936dd76c7206ad"
+      "folderSha": "6cb366873ddff7901347c9518a34e9c0a828eaa0"
     },
     "firecrawl": {
       "repo": "firecrawl/cli",
@@ -641,7 +641,7 @@
       "repo": "hyperb1iss/hyperskills",
       "path": "skills/tui-design",
       "ref": "main",
-      "folderSha": "9044e9206d32a00f4056b196182b9955321c4e05"
+      "folderSha": "f6cc0d919fbd2ba7a94822a90973cdf9299d5ee8"
     },
     "turborepo": {
       "repo": "fellipeutaka/leon",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "8cc979337141aad0e6965d49ff85132443831695",
+      "folderSha": "58574482ac4e7d589aaa5d26c339864e5d75ea56",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
