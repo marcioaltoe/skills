@@ -167,7 +167,7 @@
       "repo": "upstash/context7",
       "path": "skills/context7-cli",
       "ref": "master",
-      "folderSha": "daa594bd7c99fa391a24be6004d1d277dc6f2bea"
+      "folderSha": "4ae7ece99f1be0572a1f086bba309663fab493e2"
     },
     "copywriting": {
       "repo": "coreyhaines31/marketingskills",
@@ -191,7 +191,7 @@
       "repo": "streamlit/streamlit",
       "path": "lib/streamlit/.agents/meta-skill/developing-with-streamlit",
       "ref": "develop",
-      "folderSha": "cde7a34be5d4426ba627d9b9ad2cfd7245e4ac23",
+      "folderSha": "e38b53b0a98dd0909ec49d95db7d00c9f9ce5352",
       "licenseSha": "57bc88a15a0ee8266c259b2667e64608d3f7e292"
     },
     "doc-coauthoring": {
