@@ -137,7 +137,7 @@
       "repo": "wondelai/skills",
       "path": "clean-architecture",
       "ref": "main",
-      "folderSha": "e50c256ab8d81a0c18dd3977dfb0c5f37b9073de"
+      "folderSha": "dab64046f74b03836d8bc66ff3f19f4b55b55864"
     },
     "clean-code": {
       "repo": "fellipeutaka/leon",
@@ -167,7 +167,7 @@
       "repo": "upstash/context7",
       "path": "skills/context7-cli",
       "ref": "master",
-      "folderSha": "4ae7ece99f1be0572a1f086bba309663fab493e2"
+      "folderSha": "986cc2b0f1fc99fb4a23dcb7526b9d9efb4a73da"
     },
     "copywriting": {
       "repo": "coreyhaines31/marketingskills",
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "b52563e1a8da52d27f0039f2053ad54413b2b517",
+      "folderSha": "f8f72bef516233ba5c15054cf3b7c56c08cdd85a",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
