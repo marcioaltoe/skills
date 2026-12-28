@@ -234,7 +234,7 @@
       "repo": "fastapi/fastapi",
       "path": "fastapi/.agents/skills/fastapi",
       "ref": "master",
-      "folderSha": "b43d72b6d88a4e0fae3437c53aebf6b7adc184fb",
+      "folderSha": "0eebe7b169d6afe37906fc99dcdf090ade42ab59",
       "licenseSha": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d"
     },
     "find-skills": {
@@ -679,7 +679,7 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "path": ".claude/skills/ui-ux-pro-max",
       "ref": "main",
-      "folderSha": "68f00fb38023925e2797d637fe17a168fe2baf22",
+      "folderSha": "147717ae16b39ba2c3d8ccd84310604b125769ae",
       "licenseSha": "1e71cbf26660f31903807d099fe902c098fc7e4c"
     },
     "uv": {
