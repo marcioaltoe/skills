@@ -241,7 +241,7 @@
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills",
       "ref": "main",
-      "folderSha": "6cb366873ddff7901347c9518a34e9c0a828eaa0"
+      "folderSha": "63e2824d113ce6d6a6a0786200260a30d23aada8"
     },
     "firecrawl": {
       "repo": "firecrawl/cli",
@@ -368,7 +368,7 @@
       "repo": "blader/humanizer",
       "path": "",
       "ref": "main",
-      "folderSha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+      "folderSha": "897c4c2d4ba6af94e842382c0a1df9fea419e121"
     },
     "implement-task": {
       "repo": "marcioaltoe/roundfix",
