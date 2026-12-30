@@ -660,7 +660,7 @@
       "repo": "fastapi/typer",
       "path": "typer/.agents/skills/typer",
       "ref": "master",
-      "folderSha": "8db16610410c4c6708b37763ce3eee97ab60e37e",
+      "folderSha": "d2e1461f3c5fc7dece90052e6eb8581edd3e998c",
       "licenseSha": "a7694736cf37716aafec14b24aa8d6316ebe07a3"
     },
     "typesafe-ai": {
