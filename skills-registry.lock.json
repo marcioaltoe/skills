@@ -368,7 +368,7 @@
       "repo": "blader/humanizer",
       "path": "",
       "ref": "main",
-      "folderSha": "897c4c2d4ba6af94e842382c0a1df9fea419e121"
+      "folderSha": "4440bf266fc1958ed52729e830c0c9139f6dbfc3"
     },
     "implement-task": {
       "repo": "marcioaltoe/roundfix",
@@ -660,14 +660,14 @@
       "repo": "fastapi/typer",
       "path": "typer/.agents/skills/typer",
       "ref": "master",
-      "folderSha": "d2e1461f3c5fc7dece90052e6eb8581edd3e998c",
+      "folderSha": "d22de61bc6635b176278b998d92db20055466dfa",
       "licenseSha": "a7694736cf37716aafec14b24aa8d6316ebe07a3"
     },
     "typesafe-ai": {
       "repo": "typesafe-ai/skills",
       "path": "skills/typesafe-ai",
       "ref": "main",
-      "folderSha": "1d7aa7574f194619b5189d96c6f79bdd4cc452f2"
+      "folderSha": "cabe9e656dbc5a68247767307c51465883bd21b5"
     },
     "typescript-advanced": {
       "repo": "pedronauck/skills",
