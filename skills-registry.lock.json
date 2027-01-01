@@ -593,7 +593,7 @@
       "repo": "tech-leads-club/agent-skills",
       "path": "packages/skills-catalog/skills/(architecture)/tactical-ddd",
       "ref": "main",
-      "folderSha": "08db97629ca66fb431dd9290c86a7e0d3785f667"
+      "folderSha": "b6cc1e6858182e3e09eab677c40f04860bd53686"
     },
     "tailwindcss": {
       "repo": "pedronauck/skills",

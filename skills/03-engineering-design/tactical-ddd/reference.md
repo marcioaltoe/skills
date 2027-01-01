@@ -9,7 +9,7 @@ class Entity<T> {
   constructor(protected readonly id: T) {}
   equals(other: Entity<T>): boolean {
     if (!other || this.constructor !== other.constructor) return false;
-    return this.id === other.id; // identity only
+    return this.id === other.id;  // identity only
   }
 }
 ```
@@ -38,25 +38,20 @@ class Entity<T> {
 
 ```typescript
 class Money {
-  constructor(
-    readonly amount: number,
-    readonly currency: string
-  ) {
-    if (amount < 0) throw new Error("Amount cannot be negative");
+  constructor(readonly amount: number, readonly currency: string) {
+    if (amount < 0) throw new Error('Amount cannot be negative');
   }
-  add(other: Money): Money {
-    // side-effect-free
-    if (this.currency !== other.currency) throw new Error("Currency mismatch");
+  add(other: Money): Money {                     // side-effect-free
+    if (this.currency !== other.currency) throw new Error('Currency mismatch');
     return new Money(this.amount + other.amount, this.currency);
   }
-  equals(other: Money): boolean {
-    // value equality
+  equals(other: Money): boolean {               // value equality
     return this.amount === other.amount && this.currency === other.currency;
   }
 }
 // Mutation = replacement
-let price = new Money(100, "USD");
-price = price.add(new Money(20, "USD")); // new object, not mutation
+let price = new Money(100, 'USD');
+price = price.add(new Money(20, 'USD'));  // new object, not mutation
 ```
 
 **Rules**:
@@ -96,7 +91,7 @@ price = price.add(new Money(20, "USD")); // new object, not mutation
 class BacklogItem {
   private tasks: Task[] = [];
   private status: BacklogItemStatus;
-  private productId: ProductId; // reference by ID — not Product object
+  private productId: ProductId;   // reference by ID — not Product object
   private sprintId: SprintId | null;
 
   estimateTaskHours(taskId: TaskId, hours: number): void {
@@ -108,7 +103,7 @@ class BacklogItem {
   }
 
   commitTo(sprint: Sprint): void {
-    if (!this.isScheduledForRelease()) throw new Error("Must be scheduled.");
+    if (!this.isScheduledForRelease()) throw new Error('Must be scheduled.');
     if (this.isCommittedToSprint() && sprint.sprintId !== this.sprintId) {
       this.uncommitFromSprint();
     }
@@ -187,7 +182,7 @@ class OrderConfirmed implements DomainEvent {
   readonly eventVersion = 1;
   constructor(
     readonly orderId: OrderId,
-    readonly confirmedBy: UserId
+    readonly confirmedBy: UserId,
   ) {}
 }
 ```

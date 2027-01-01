@@ -45,9 +45,9 @@ For each class under review:
 class OrderService {
   confirm(orderId: string): void {
     const order = this.repo.find(orderId);
-    order.setStatus("CONFIRMED"); // setter
-    order.setConfirmedAt(new Date()); // setter
-    order.setConfirmedBy(this.userId); // setter
+    order.setStatus('CONFIRMED');        // setter
+    order.setConfirmedAt(new Date());    // setter
+    order.setConfirmedBy(this.userId);  // setter
     this.repo.save(order);
   }
 }
@@ -60,24 +60,12 @@ class OrderService {
 ```typescript
 // ❌ Pure data bag
 class Product {
-  getName(): string {
-    return this.name;
-  }
-  setName(v: string) {
-    this.name = v;
-  }
-  getPrice(): number {
-    return this.price;
-  }
-  setPrice(v: number) {
-    this.price = v;
-  }
-  getStock(): number {
-    return this.stock;
-  }
-  setStock(v: number) {
-    this.stock = v;
-  }
+  getName(): string { return this.name; }
+  setName(v: string) { this.name = v; }
+  getPrice(): number { return this.price; }
+  setPrice(v: number) { this.price = v; }
+  getStock(): number { return this.stock; }
+  setStock(v: number) { this.stock = v; }
 }
 ```
 
@@ -88,8 +76,8 @@ class Product {
 ```typescript
 // ❌ Primitives lose domain meaning and validation
 class Order {
-  customerId: string; // Should be CustomerId VO
-  totalAmount: number; // Should be Money VO
-  currency: string; // Part of Money VO
+  customerId: string;   // Should be CustomerId VO
+  totalAmount: number;  // Should be Money VO
+  currency: string;     // Part of Money VO
 }
 ```
