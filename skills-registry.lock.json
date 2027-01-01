@@ -137,7 +137,7 @@
       "repo": "wondelai/skills",
       "path": "clean-architecture",
       "ref": "main",
-      "folderSha": "dab64046f74b03836d8bc66ff3f19f4b55b55864"
+      "folderSha": "871f3078162241a2ce6bbed97f008b3572098abf"
     },
     "clean-code": {
       "repo": "fellipeutaka/leon",
@@ -660,7 +660,7 @@
       "repo": "fastapi/typer",
       "path": "typer/.agents/skills/typer",
       "ref": "master",
-      "folderSha": "d22de61bc6635b176278b998d92db20055466dfa",
+      "folderSha": "022efca7f12fea6d04b1f4f69e85a05ab1244171",
       "licenseSha": "a7694736cf37716aafec14b24aa8d6316ebe07a3"
     },
     "typesafe-ai": {
